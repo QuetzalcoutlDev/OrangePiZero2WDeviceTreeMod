@@ -36,7 +36,9 @@ case "$response" in
     n|N)
         echo "Saliendo..."
         exit 1
+        ;;
     *)
         echo "Opción no valida..."
         exit 1
+        ;;
 esac

@@ -27,6 +27,21 @@ usb@5101000 {
 
 Puedes ejecutar el comando `find /boot -name "*zero2w*.dtb"`, para comprobar el nombre del archivo y después realizar los pasos siguientes:
 
+Puedes clonar este repositorio para poder ejecutar `autoconfig.sh`
+```bash
+git clone https://github.com/QuetzalcoutlDev/OrangePiZero2WDeviceTreeMod.git
+cd OrangePiZero2WDeviceTreeMod
+```
+
+Puedes ejecutar la autoconfiguración como:
+```bash
+sudo bash autoconfig.sh
+```
+
+O puedes generar tus propios archivos .dtb y .dts usando:
+```bash
+sudo bash generate_files.sh
+```
 
 # Hacer una copia del archivo original en la carpeta actual 
 
